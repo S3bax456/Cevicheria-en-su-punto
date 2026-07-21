@@ -1,23 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&family=Chewy&family=Montserrat:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  /* CAMBIA AQUÍ LAS TIPOGRAFÍAS DEL MENÚ (Usa Google Fonts) */
-  --font-sans: "Nunito", "Inter", system-ui, -apple-system, sans-serif;
-  --font-title: "Chewy", sans-serif;   /* Tipografía para Títulos (ej. Chewy, Playfair, etc.) */
-  --font-category: "Fredoka", sans-serif; /* Tipografía para Categorías */
-  --font-dish: "Quicksand", sans-serif;     /* Tipografía para Platos y Precios */
-  --font-slogan: "Quicksand", sans-serif;  /* Tipografía para Eslogans/Marquee (ej. Quicksand) */
+  /* TIPOGRAFÍAS CEVICHERÍA EN SU PUNTO */
+  --font-sans: "Montserrat", "Open Sans", system-ui, -apple-system, sans-serif;
+  --font-title: "Titan One", "Chewy", cursive, sans-serif;
+  --font-category: "Titan One", "Fredoka", sans-serif;
+  --font-dish: "Montserrat", "Open Sans", sans-serif;
+  --font-slogan: "Montserrat", sans-serif;
   
-  /* CAMBIA AQUÍ LOS COLORES DEL MENÚ (Usa formato HEX) */
-  --color-primary: #E91E63;      /* Color principal de la marca (Fucsia/Magenta) */
-  --color-secondary: #8BC34A;    /* Color de acento/secundario (Verde Kiwi) */
-  --color-dark: #4A148C;         /* Color de texto oscuro principal (Morado Oscuro) */
-  --color-light: #FDF2F8;        /* Color de fondo del body (Rosa Pálido) */
+  /* COLORES CEVICHERÍA EN SU PUNTO */
+  --color-primary: #0056b3;      /* Azul Marino */
+  --color-secondary: #00a2e8;    /* Azul Celeste Fresco */
+  --color-dark: #1e293b;         /* Slate Oscuro */
+  --color-light: #ffffff;        /* Blanco Limpio */
   
-  --shadow-glass: 0 8px 32px 0 rgba(233, 30, 99, 0.08);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 86, 179, 0.12);
   --glass-bg: rgba(255, 255, 255, 0.95);
-  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-border: rgba(0, 162, 232, 0.2);
 }
 
 body {
